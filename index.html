@@ -1,32 +1,241 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>DesignBridge</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DesignBridge | From Concept to Manufacturing</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f7f8fa;
+      color: #101820;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #061b2d, #0b2c45);
+      color: white;
+      padding: 28px 22px;
+      text-align: center;
+    }
+    .logo {
+      font-size: 42px;
+      font-weight: 800;
+      letter-spacing: -1px;
+    }
+    .tagline {
+      color: #d8842c;
+      font-weight: 700;
+      letter-spacing: 2px;
+      margin-top: 8px;
+      text-transform: uppercase;
+      font-size: 13px;
+    }
+    .hero {
+      padding: 70px 22px;
+      text-align: center;
+      background: white;
+    }
+    .hero h1 {
+      font-size: 42px;
+      line-height: 1.1;
+      margin-bottom: 18px;
+      color: #061b2d;
+    }
+    .hero p {
+      max-width: 720px;
+      margin: 0 auto 30px;
+      font-size: 19px;
+      color: #4a5561;
+    }
+    .button {
+      display: inline-block;
+      background: #d8842c;
+      color: white;
+      text-decoration: none;
+      padding: 15px 28px;
+      border-radius: 8px;
+      font-weight: 700;
+      margin: 8px;
+    }
+    .button.secondary {
+      background: #061b2d;
+    }
+    section {
+      padding: 55px 22px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      text-align: center;
+      color: #061b2d;
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+    .card {
+      background: white;
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      border-top: 4px solid #d8842c;
+    }
+    .card h3 {
+      color: #061b2d;
+      margin-bottom: 10px;
+    }
+    .dark {
+      background: #061b2d;
+      color: white;
+      max-width: none;
+    }
+    .dark h2 {
+      color: white;
+    }
+    .dark .card {
+      background: #0b2c45;
+      color: white;
+      border-top: 4px solid #d8842c;
+    }
+    .projects {
+      background: #eef2f5;
+      max-width: none;
+    }
+    .about {
+      text-align: center;
+      max-width: 850px;
+    }
+    .about p {
+      font-size: 18px;
+      color: #4a5561;
+      margin-bottom: 18px;
+    }
+    footer {
+      background: #061b2d;
+      color: white;
+      text-align: center;
+      padding: 35px 22px;
+    }
+    footer p {
+      color: #cbd5df;
+      margin-top: 8px;
+    }
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 34px;
+      }
+      .logo {
+        font-size: 34px;
+      }
+    }
+  </style>
 </head>
-
-<body style="font-family:Arial; max-width:800px; margin:auto; padding:40px;">
-
-<h1>DesignBridge™</h1>
-
-<h2>Turn Product Ideas Into Manufactured Products</h2>
-
-<p>
-Upload your product concept and receive:
-</p>
-
-<ul>
-<li>Manufacturability Assessment</li>
-<li>Material Recommendations</li>
-<li>Prototype Guidance</li>
-<li>Manufacturing Pathway</li>
-<li>U.S. Manufacturer Matches</li>
-</ul>
-
-<h3>Coming Soon</h3>
-
-<p>
-Submit your idea and join the waitlist.
-</p>
-
+<body>
+  <header>
+    <div class="logo">DesignBridge™</div>
+    <div class="tagline">Ideas. Engineered. Realized.</div>
+  </header>
+  <div class="hero">
+    <h1>From Product Idea to Manufacturing Pathway</h1>
+    <p>
+      DesignBridge helps inventors, industrial designers, entrepreneurs, and startups turn sketches,
+      renders, PowerPoints, and product concepts into manufacturable products.
+    </p>
+    <a class="button" href="mailto:skyforgedesigns@gmail.com?subject=DesignBridge Product Submission">Start Your Project</a>
+    <a class="button secondary" href="#projects">View Examples</a>
+  </div>
+  <section>
+    <h2>How It Works</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Upload Your Concept</h3>
+        <p>Submit sketches, CAD files, renderings, product descriptions, or pitch decks.</p>
+      </div>
+  <div class="card">
+    <h3>2. Get a Product Review</h3>
+    <p>Receive manufacturability insights, material suggestions, prototype guidance, and next steps.</p>
+  </div>
+  <div class="card">
+    <h3>3. Find the Right Path</h3>
+    <p>Identify possible U.S. manufacturer categories, production methods, and development needs.</p>
+  </div>
+</div>
+  </section>
+  <section class="dark">
+    <h2>What DesignBridge Helps With</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Manufacturability Reviews</h3>
+        <p>Understand whether your idea can realistically be made and what changes may be needed.</p>
+      </div>
+  <div class="card">
+    <h3>Material Recommendations</h3>
+    <p>Explore materials for soft goods, furniture, plastics, lighting, home products, and more.</p>
+  </div>
+  <div class="card">
+    <h3>Prototype Planning</h3>
+    <p>Get a clearer plan for moving from concept to sample, prototype, or small-batch production.</p>
+  </div>
+  <div class="card">
+    <h3>Manufacturer Matching</h3>
+    <p>Learn what type of U.S. manufacturer may be the best fit for your product category.</p>
+  </div>
+</div>
+  </section>
+  <section class="projects" id="projects">
+    <h2>Featured Concept Categories</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Soft Goods</h3>
+        <p>Baby products, bags, plush toys, textile products, and sewn prototypes.</p>
+      </div>
+  <div class="card">
+    <h3>Furniture</h3>
+    <p>Compact living products, multifunctional furniture, upholstery, and home systems.</p>
+  </div>
+  <div class="card">
+    <h3>Consumer Products</h3>
+    <p>Home goods, lifestyle products, accessories, and early-stage invention concepts.</p>
+  </div>
+  <div class="card">
+    <h3>Lighting + Decor</h3>
+    <p>Decorative lighting, sculptural objects, and premium interior product concepts.</p>
+  </div>
+</div>
+  </section>
+  <section class="about">
+    <h2>Why DesignBridge?</h2>
+    <p>
+      Many people have powerful product ideas but do not know what materials to use, what files are needed,
+      what a manufacturer expects, or how to move from concept to production.
+    </p>
+    <p>
+      DesignBridge exists to close that gap — helping ideas become clearer, more manufacturable,
+      and ready for the next stage of development.
+    </p>
+  </section>
+  <section>
+    <h2>Ready to Start?</h2>
+    <div class="card" style="text-align:center; max-width:700px; margin:auto;">
+      <h3>Submit Your Product Idea</h3>
+      <p>
+        Send your concept, sketch, render, or product description and receive guidance on how it could move toward manufacturing.
+      </p>
+      <a class="button" href="mailto:skyforgedesigns@gmail.com?subject=DesignBridge Product Submission">Start Your Project</a>
+    </div>
+  </section>
+  <footer>
+    <h3>DesignBridge™</h3>
+    <p>Bridging product ideas, design strategy, and manufacturing pathways.</p>
+    <p>© 2026 DesignBridge. All rights reserved.</p>
+  </footer>
 </body>
 </html>
